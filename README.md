@@ -12,8 +12,6 @@ class WZK:
     workspace = "somewhere between a paper and a working prototype"
 ```
 
-### `01 / selected experiments`
-
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -49,15 +47,11 @@ class WZK:
 </tr>
 </table>
 
-### `02 / research threads`
-
 ```text
 agents ──────── tool use · protocol analysis · verifiable evaluation
 learning ────── reinforcement learning · algorithm reproduction
 physical AI ─── robot simulation · differentiable design
 ```
-
-### `03 / lab notebook`
 
 Experiments, implementation notes, and lessons from reproducing papers.
 
