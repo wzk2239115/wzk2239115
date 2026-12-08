@@ -1,4 +1,4 @@
-![WZK — Build. Train. Verify. A metal skull with red optics scanning left and right.](./assets/optics-header.gif)
+![WZK — Build. Train. Verify. A metal skull with softly pulsing red optics.](./assets/optics-breath.gif)
 
 <p align="center">
   <a href="https://github.com/wzk2239115?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-63ffb4?style=for-the-badge&amp;labelColor=0d1117&amp;color=174a38" /></a>
