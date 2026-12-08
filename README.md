@@ -1,4 +1,4 @@
-[![WZK — Build. Train. Verify. Open the interactive red optics experiment.](./assets/optics-header.svg)](https://wzk2239115.github.io/wzk2239115/)
+![WZK — Build. Train. Verify. A metal skull with red optics scanning left and right.](./assets/optics-header.gif)
 
 <p align="center">
   <a href="https://github.com/wzk2239115?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-63ffb4?style=for-the-badge&amp;labelColor=0d1117&amp;color=174a38" /></a>
