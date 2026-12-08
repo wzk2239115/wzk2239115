@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d0e">
+  <meta name="description" content="An interactive red-optics experiment by WZK. Move the pointer or use the slider to direct the gaze.">
+  <title>Optics experiment — WZK</title>
+  <link rel="icon" href="./favicon.png">
+  <link rel="stylesheet" href="./site.css">
+  <script src="./gaze.js" defer></script>
+</head>
+<body>
+  <div class="workspace">
+    <header class="topbar">
+      <a class="home" href="https://github.com/wzk2239115">wzk@lab<span aria-hidden="true">:~</span></a>
+      <a class="profile" href="https://github.com/wzk2239115">GitHub profile <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="hero">
+      <div class="intro">
+        <p class="command"><span aria-hidden="true">$</span> whoami</p>
+        <h1>WZK<span aria-hidden="true">_</span></h1>
+        <p class="tagline">Build. Train. Verify.</p>
+        <p id="gaze-help" class="instruction">Move your cursor or use the slider to steer the red optics.</p>
+        <a class="repository" href="https://github.com/wzk2239115?tab=repositories">Explore repositories <span aria-hidden="true">↗</span></a>
+      </div>
+      <figure class="optics">
+        <div class="frame" id="optics-frame">
+          <video id="optics-video" width="960" height="720" preload="auto" playsinline muted
+                 data-source="./media/eye-scan.mp4" poster="./media/eye-scan-poster.webp" aria-label="Close-up of a metal skull with moving red optics">
+          </video>
+        </div>
+        <figcaption class="controls">
+          <label for="gaze-position" class="control-label">Gaze direction</label>
+          <span aria-hidden="true" class="direction">←</span>
+          <input id="gaze-position" type="range" min="0" max="60" value="30"
+                 aria-describedby="gaze-help" aria-valuetext="Center">
+          <span aria-hidden="true" class="direction">→</span>
+          <p class="error" id="video-message" role="status" hidden>Interactive footage is unavailable in this browser.</p>
+        </figcaption>
+      </figure>
+    </main>
+  </div>
+</body>
+</html>
